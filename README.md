@@ -4,7 +4,7 @@ My catalog app picks its layout based on how much width is available, using `Lay
 
 ## Screenshots
 
-![List layout](screenshots/list.jpg)
-![Two-column grid](screenshots/2_column.jpg)
-![Three-column grid](screenshots/3_colum.jpg)
-![Dark mode](screenshots/4_darkmode.jpg)
+![List layout](screenshots/list.png)
+![Two-column grid](screenshots/2_column.png)
+![Three-column grid](screenshots/3_colum.png)
+![Dark mode](screenshots/4_darkmode.png)
